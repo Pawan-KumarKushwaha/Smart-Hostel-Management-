@@ -1,0 +1,13 @@
+test_duplicate_student_rejected (test_smart_hostel.HostelProjectTests.test_duplicate_student_rejected) ... ok
+test_priority_examples (test_smart_hostel.HostelProjectTests.test_priority_examples) ... ok
+test_register_complaint (test_smart_hostel.HostelProjectTests.test_register_complaint) ... ok
+test_reject_wrong_room_for_complaint (test_smart_hostel.HostelProjectTests.test_reject_wrong_room_for_complaint) ... ok
+test_search_student_by_room (test_smart_hostel.HostelProjectTests.test_search_student_by_room) ... ok
+test_student_add_returns_to_main_menu_instead_of_exiting (test_smart_hostel.HostelProjectTests.test_student_add_returns_to_main_menu_instead_of_exiting) ... ok
+test_student_is_saved_to_csv (test_smart_hostel.HostelProjectTests.test_student_is_saved_to_csv) ... ok
+test_unknown_student_rejected (test_smart_hostel.HostelProjectTests.test_unknown_student_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.012s
+
+OK

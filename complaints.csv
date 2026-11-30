@@ -1,0 +1,7 @@
+complaint_id,student_id,room,category,description,priority,status,created_at,updated_at
+C001,101,A-204,Electricity,Fan is not working,Medium,Pending,2026-09-30 09:00,2026-09-30 09:00
+C002,101,A-204,Water,Water leakage near the washroom,High,Pending,2026-09-30 09:20,2026-09-30 09:20
+C003,101,A-204,Cleanliness,Minor cleaning required in corridor,Low,Resolved,2026-09-30 10:00,2026-09-30 16:00
+C004,102,B-201,Internet,Wi-Fi connection is unstable,Medium,In Progress,2026-09-30 11:00,2026-10-01 09:00
+C005,103,A-205,Water,Low water pressure in tap,Medium,Pending,2026-09-30 12:00,2026-09-30 12:00
+C006,S26CSEU2834,1225,Electricity,no light,Medium,Pending,2026-11-24 12:30,2026-11-24 12:30
